@@ -1,11 +1,613 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Capstone Project</title>
-</head>
-<body>
-    
-</body>
+
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="css/index.css" />
+
+    <!-- Google Fonts CDN Links -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome CDN Links -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Bootstrap CDN Links -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- header/navbar started -->
+    <header>
+      <div class="container">
+        <nav class="main-nav">
+          <!-- Logo -->
+          <div class="logo">
+            <img src="assets/images/logo.jpg" alt="Logo" />
+          </div>
+
+          <!-- navigation links -->
+          <ul class="navlist">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact Support </a></li>
+          </ul>
+
+          <!-- Hamburger Menu button -->
+          <div class="hamburger-menu">
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navlist"
+              aria-controls="navlist"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <i class="fa-solid fa-bars fs-5"></i>
+            </button>
+          </div>
+        </nav>
+      </div>
+      <!-- collapse menu -->
+      <div class="collapse navbar-collapse bg-dark" id="navlist">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item">
+            <a class="nav-link text-white text-center" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white text-center" href="#services"
+              >Services</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white text-center" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white text-center" href="#testimonials"
+              >Testimonials</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white text-center" href="#contact"
+              >Contact Support
+            </a>
+          </li>
+        </ul>
+      </div>
+    </header>
+    <!-- header/navbar end -->
+
+    <!-- hero section stared -->
+    <section class="hero">
+      <div class="hero-text">
+        <h2>
+          Best <em>EdTech</em> Company <br />
+          &amp; Programming
+          <em>Services</em>
+        </h2>
+        <div class="divider"></div>
+        <p>
+          "Master in-demand programming languages through hands-on projects,
+          interactive coding challenges, and expert mentorship. Whether you are
+          writing your first line of code or scaling your software engineering
+          career, we give you the practical skills to build real-world
+          applications with confidence."
+          <br /><br /><br />
+        </p>
+      </div>
+    </section>
+    <!-- hero section end -->
+
+    <!-- services section started -->
+    <div class="container">
+      <section class="row services" id="services">
+        <div class="col-12">
+          <div class="section-heading">
+            <h4>Services</h4>
+            <h1>Learn Skills</h1>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="service-item">
+            <i class="fa-solid fa-book"></i>
+            <h4>Interactive plantform</h4>
+            <p>
+              Learn through an intuitive, browser-based workspace with
+              structured lessons, real-time code execution, and instant visual
+              feedback.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="service-item">
+            <i class="fa-solid fa-code"></i>
+            <h4>Doubt Support</h4>
+            <p>
+              Get unstuck quickly with dedicated 1-on-1 assistance from
+              experienced mentors ready to review your code and clear
+              roadblocks.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="service-item">
+            <i class="fa-solid fa-computer-mouse"></i>
+            <h4>Interactive Coding Challenges</h4>
+            <p>
+              Sharpen your logic and problem-solving speed with hands-on coding
+              exercises, quizzes, and real-world algorithmic problems.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="service-item">
+            <i class="fa-solid fa-tablet"></i>
+            <h4>Mobile and Tablet Coding!</h4>
+            <p>
+              Practice programming anytime, anywhere with a fully responsive
+              coding environment optimized for smartphones and tablets.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="service-item">
+            <i class="fa-solid fa-archway"></i>
+            <h4>Support for Coding Enthusiasts</h4>
+            <p>
+              Join a thriving community of fellow learners, participate in
+              coding discussions, and collaborate on projects to grow together.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="service-item">
+            <i class="fa-solid fa-puzzle-piece"></i>
+            <h4>customizable Coding Experience</h4>
+            <p>
+              Tailor your learning path, editor themes, and difficulty pace to
+              match your personal goals and preferred programming stack.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- services section end -->
+
+    <!-- banner started -->
+    <div class="container-fluid">
+      <section class="row banner">
+        <div class="col-lg-5 col-md-12">
+          <h4>
+            Coding <em>Solutions</em> and <strong>Programming</strong> Mastery
+          </h4>
+        </div>
+        <div class="col-lg-7 col-md-12">
+          <div class="buttons">
+            <div class="btn btn1">
+              <a href="#about">Discover More</a>
+            </div>
+            <div class="btn btn2">
+              <a href="#contact">Contact Us</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <br /><br />
+      <!-- banner end  -->
+
+      <!-- about section start-->
+      <section class="row about-us" id="about">
+        <div class="col-12">
+          <div class="section-heading">
+            <h4>About Us</h4>
+            <h1>Know Us Better</h1>
+          </div>
+          <div class="details">
+            <div class="btn btn-warning">
+              <span>Coding Courses</span>
+            </div>
+            <ul class="course-list">
+              <li class="list-head bg-dark-subtle d-none d-md-flex">
+                <span>Course Title</span>
+                <span>Duration</span>
+                <span>Level</span>
+                <span>Instructor</span>
+              </li>
+              <li>
+                <span class="item-title">Web Development Basics</span>
+                <span>3 Months</span>
+                <span>Beginner</span>
+                <span>John Doe</span>
+              </li>
+              <li class="bg-dark-subtle">
+                <span class="item-title">Advanced JavaScript</span>
+                <span>4 Months</span>
+                <span>Intermediate</span>
+                <span>Jane Smith</span>
+              </li>
+              <li>
+                <span class="item-title">Data Structures</span>
+                <span>6 Months</span>
+                <span>Advanced</span>
+                <span>Chris Williams</span>
+              </li>
+              <li class="bg-dark-subtle">
+                <span class="item-title">Full Stack Development</span>
+                <span>8 Months</span>
+                <span>Expert</span>
+                <span>Emily Johnson</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+    <br />
+    <!-- about section end -->
+
+    <!-- learning plan form start-->
+    <section class="plan">
+      <div class="row align-items-center">
+        <div class="col-12 col-md-6 mb-4 mb-md-0">
+          <div class="student1">
+            <img src="/assets/images/pic.png" alt="pic" />
+          </div>
+        </div>
+
+        <!-- second section form container -->
+        <div class="col-12 col-md-6">
+          <div class="form1 card-body">
+            <div class="section-heading text-center">
+              <h4>your coding journey</h4>
+              <h1>create a learning plan</h1>
+            </div>
+            <form>
+              <div class="mb-3">
+                <label class="form-label fs-5 text-light" for="name"
+                  >Your Name</label
+                >
+                <input class="form-control" type="text" id="name" />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label fs-5 text-light" for="email"
+                  >Your Email</label
+                >
+                <input class="form-control" type="email" id="email" />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label fs-5 text-light" for="learningArea"
+                  >Learning Area</label
+                >
+                <input class="form-control" type="text" id="learningArea" />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label fs-5 text-light" for="goal"
+                  >Your Goal</label
+                ><br />
+                <select class="form-select" name="goal" id="goal">
+                  <option value="">Choose an Option</option>
+                </select>
+              </div>
+              <div style="text-align: center">
+                <button class="btn submit1" type="submit">Submit Now</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <br />
+    <br />
+
+    <!-- learning plan form end -->
+
+    <!-- testimonials start -->
+    <div class="container">
+      <section class="row testimonials" id="testimonials">
+        <div class="col-12">
+          <div class="section-heading text-center">
+            <h4>TESTIMONIALS</h4>
+            <h1>What Our Students Say</h1>
+          </div>
+        </div>
+
+        <div
+          id="testimonialCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="testimonial-card">
+                <div class="content">
+                  <i class="fa fa-quote-left"></i>
+                  <p>
+                    The interactive platform and instant doubt support
+                    completely transformed how I learn. Whenever I hit a
+                    roadblock with React or backend APIs, mentors stepped in to
+                    help me debug my code step-by-step instead of just handing
+                    over the answer.
+                  </p>
+                  <h4>Noah Williams</h4>
+                  <span class="subtitle">Full Stack Development</span>
+                </div>
+                <div class="image-container">
+                  <img
+                    src="assets/images/testimonials-01.jpg"
+                    alt="testimonials-1"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="testimonial-card">
+                <div class="content">
+                  <i class="fa fa-quote-left"></i>
+                  <p>
+                    Being able to practice coding challenges right from my
+                    tablet between classes kept me consistent every day. Within
+                    a few months, I went from basic HTML to building responsive
+                    web apps with complete confidence.
+                  </p>
+                  <h4>Isabella Hernandez</h4>
+                  <span class="subtitle">Web Development student</span>
+                </div>
+                <div class="image-container">
+                  <img
+                    src="assets/images/testimonials-02.png"
+                    alt="testimonials-2"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="testimonial-card">
+                <div class="content">
+                  <i class="fa fa-quote-left"></i>
+                  <p>
+                    I loved how customizable the learning experience was—I could
+                    adjust the pace to fit my schedule and focus on Python and
+                    real-world data problems. The structured roadmap gave me the
+                    exact practical skills I needed.
+                  </p>
+                  <h4>Sophia Anderson</h4>
+                  <span class="subtitle">Data Science Enthusiast</span>
+                </div>
+                <div class="image-container">
+                  <img
+                    src="assets/images/testimonials-03.jpg"
+                    alt="testimonials-3"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+    </div>
+    <br />
+    <br />
+    <!-- testimonials end -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+      <div class="container">
+        <!-- Section Heading -->
+        <div class="text-center mb-4">
+          <h6
+            class="text-uppercase fw-bold"
+            style="color: var(--primary-orange)"
+          >
+            Contact Us
+          </h6>
+          <h2 class="fw-bold text-dark">Let's Connect</h2>
+        </div>
+
+        <!-- 1. Full-Width Google Map -->
+        <div
+          class="ratio ratio-21x9 rounded-3 shadow-sm overflow-hidden map-frame"
+        >
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.618625836734!2d77.0867783!3d28.4594965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d18d700000001%3A0x6d8e3e6f6e6e6e6e!2sCoding%20Ninjas!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <!-- 2. Contact Info Cards (overlapping bottom of map on md+ screens) -->
+        <div
+          class="row g-4 justify-content-center position-relative z-2 px-md-4 contact-cards-overlap"
+        >
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100 border-0 shadow text-center p-4 info-card">
+              <div class="card-body">
+                <i
+                  class="fa-solid fa-envelope fs-2 mb-3"
+                  style="color: var(--accent-green)"
+                ></i>
+                <h5 class="card-title fw-bold mb-2">Email Address</h5>
+                <a
+                  href="mailto:john.doe@codingninjas.com"
+                  class="text-decoration-none fw-semibold"
+                  style="color: var(--accent-green)"
+                >
+                  john.doe@codingninjas.com
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100 border-0 shadow text-center p-4 info-card">
+              <div class="card-body">
+                <i
+                  class="fa-solid fa-phone fs-2 mb-3"
+                  style="color: var(--accent-green)"
+                ></i>
+                <h5 class="card-title fw-bold mb-2">Phone Number</h5>
+                <a
+                  href="tel:0100200340"
+                  class="text-decoration-none fw-semibold"
+                  style="color: var(--accent-green)"
+                >
+                  010-020-0340
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6">
+            <div class="card h-100 border-0 shadow text-center p-4 info-card">
+              <div class="card-body">
+                <i
+                  class="fa-solid fa-map-location-dot fs-2 mb-3"
+                  style="color: var(--accent-green)"
+                ></i>
+                <h5 class="card-title fw-bold mb-2">Address</h5>
+                <a
+                  href="#"
+                  class="text-decoration-none fw-semibold"
+                  style="color: var(--accent-green)"
+                >
+                  Haryana, India
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Contact Inquiry Form -->
+        <div class="row justify-content-center mt-5 pt-2">
+          <div class="col-lg-10">
+            <h3 class="text-center fw-bold mb-4">
+              Feel Free To Inquire About Our Coding Courses
+            </h3>
+
+            <form id="contact-form" action="" method="post">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <input
+                    type="text"
+                    name="name"
+                    class="form-control form-control-lg border-0 bg-dark-subtle fs-6"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <input
+                    type="tel"
+                    name="phone"
+                    class="form-control form-control-lg border-0 bg-dark-subtle fs-6"
+                    placeholder="Your Phone"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <input
+                    type="email"
+                    name="email"
+                    class="form-control form-control-lg border-0 bg-dark-subtle fs-6"
+                    placeholder="Your E-mail"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <input
+                    type="text"
+                    name="subject"
+                    class="form-control form-control-lg border-0 bg-dark-subtle fs-6"
+                    placeholder="Subject"
+                  />
+                </div>
+                <div class="col-12">
+                  <textarea
+                    name="message"
+                    class="form-control form-control-lg border-0 bg-dark-subtle fs-6"
+                    rows="6"
+                    placeholder="Your Message"
+                    required
+                  ></textarea>
+                </div>
+                <div class="col-12 text-center mt-4">
+                  <button type="submit" class="btn px-5 fw-semibold submit1">
+                    Send Message
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- inquiry form -->
+    <!-- footer -->
+    <!-- Footer Section -->
+    <footer class="footer-section bg-dark text-white text-center py-4">
+      <div class="container">
+        <p class="mb-1 small">
+          Copyright &copy; 2026 Coding Ninjas Co., Ltd. All Rights Reserved.
+        </p>
+        <p class="mb-0 small text-secondary">
+          Designed by
+          <a href="#" class="text-decoration-none fw-semibold footer-link"
+            >Coding Ninjas</a
+          >
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>
